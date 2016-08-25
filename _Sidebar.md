@@ -37,6 +37,7 @@ Controls:
 Extenders:
 * [[AlwaysVisibleControl|AlwaysVisibleControlExtender]]
 * [[Animation|AnimationExtender]]
+  * [[AnimationScripts|Animation]]
 * [[AutoComplete|AutoCompleteExtender]]
 * [[BalloonPopup|BalloonPopupExtender]]
 * [[Calendar|CalendarExtender]]
