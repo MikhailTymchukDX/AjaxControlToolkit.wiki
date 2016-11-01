@@ -44,6 +44,7 @@
 | Name | Description |
 | --- | --- |
 | [.ctor(target, duration, fps, visible)](#ctortarget-duration-fps-visible) | <br> |
+| [doAction()](#doaction) |  Hides the target. <br> |
 
 
 ## Client properties
@@ -81,3 +82,7 @@ _Params:_
     * _Type:_ Boolean
     * _Description:_ true to show the target, false to hide it. The default value is false.
 
+
+### doAction()
+
+ Hides the target. 
