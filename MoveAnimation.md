@@ -37,7 +37,6 @@
 | Name | Description |
 | --- | --- |
 | [.ctor(target, duration, fps, horizontal, vertical, relative, unit)](#ctortarget-duration-fps-horizontal-vertical-relative-unit) | <br> |
-| [onStart()](#onstart) |  The onStart method is called just before the animation is played each time. <br> |
 
 
 ## Client methods
@@ -82,7 +81,3 @@ _Params:_
     * _Type:_ String
     * _Description:_ Unit of the interpolated values. The default value is 'px'.
 
-
-### onStart()
-
- The onStart method is called just before the animation is played each time. 

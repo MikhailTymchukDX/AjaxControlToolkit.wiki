@@ -36,7 +36,7 @@
 
 | Name | Description |
 | --- | --- |
-| [get_script](#getscript) |  JavaScript to execute. <br> |
+| [script](#script) |  JavaScript to execute. <br> |
 
 
 ## Client methods
@@ -49,7 +49,7 @@
 
 ## Client properties
 
-### get_script
+### script
 
  JavaScript to execute. 
 

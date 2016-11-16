@@ -49,8 +49,6 @@
 | --- | --- |
 | [.ctor(target, duration, fps, scaleFactor, unit, center, scaleFont, fontUnit)](#ctortarget-duration-fps-scalefactor-unit-center-scalefont-fontunit) | <br> |
 | [getAnimatedValue(percentage)](#getanimatedvaluepercentage) |  Get the amount to scale the target. <br> |
-| [onEnd()](#onend) |  The onEnd method is called just after the animation is played each time. <br> |
-| [onStart()](#onstart) |  The onStart method is called just before the animation is played each time. <br> |
 | [setValue(scale)](#setvaluescale) |  Scale the target by the given percentage. <br> |
 
 
@@ -145,10 +143,6 @@ _Params:_
     * _Description:_ Percentage of the animation already complete.
 
 
-### onStart()
-
- The onStart method is called just before the animation is played each time. 
-
 ### setValue(scale)
 
  Scale the target by the given percentage. 
@@ -159,7 +153,3 @@ _Params:_
     * _Type:_ Number
     * _Description:_ Percentage to scale the target.
 
-
-### onEnd()
-
- The onEnd method is called just after the animation is played each time. 

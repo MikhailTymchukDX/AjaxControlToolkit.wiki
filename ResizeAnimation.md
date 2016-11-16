@@ -46,7 +46,6 @@
 | Name | Description |
 | --- | --- |
 | [.ctor(target, duration, fps, width, height, unit)](#ctortarget-duration-fps-width-height-unit) | <br> |
-| [onStart()](#onstart) |  The onStart method is called just before the animation is played each time. <br> |
 
 
 ## Client properties
@@ -106,7 +105,3 @@ _Params:_
     * _Type:_ String
     * _Description:_ Length unit for the size of the target. The default value is 'px'.
 
-
-### onStart()
-
- The onStart method is called just before the animation is played each time. 
