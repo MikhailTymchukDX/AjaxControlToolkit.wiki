@@ -38,8 +38,8 @@
 | --- | --- |
 | [duration](#duration) |  Length of the animation in seconds. The default is 1\. <br> |
 | [fps](#fps) |  Number of steps per second. The default is 25. <br> |
-| [isActive](#isactive) |  true if animation is active, false if not. <br> |
-| [isPlaying](#isplaying) |  true if animation is playing, false if not. <br> |
+| [isActive](#isactive) |  A boolean value that determines whether or not animation is active. <br> |
+| [isPlaying](#isplaying) |  A boolean value that determines whether or not animation is currently playing. <br> |
 | [percentComplete](#percentcomplete) |  Percentage of the animation already played. <br> |
 | [target](#target) |  Target Sys.UI.DomElement of the animation. If the target of this animation is null and the animation has a parent, then it will recursively use the target of the parent animation instead. <br> |
 
@@ -56,7 +56,7 @@
 | [onStep(percentage)](#onsteppercentage) |  The onStep method is called repeatedly to progress the animation through each frame. <br> |
 | [pause()](#pause) |  Pause the animation if it is playing. Calling play will resume where the animation left off. <br> |
 | [play()](#play) |  Play the animation from the beginning or where it was left off when paused. <br> |
-| [setAnimationTarget(id)](#setanimationtargetid) |  Sets animation target by id. <br> |
+| [setAnimationTarget(id)](#setanimationtargetid) |  Set the animation target by its identifier. <br> |
 | [setOwner(owner)](#setownerowner) |  Makes this animation the child of another animation. <br> |
 | [setValue(value)](#setvaluevalue) |  Set the current state of the animation. <br> |
 | [stop(finish)](#stopfinish) |  Stop playing the animation. <br> |
@@ -66,9 +66,9 @@
 
 | Name | Description |
 | --- | --- |
-| [ended](#ended) |  Fires just after the animation is played each time. <br> |
-| [started](#started) |  Fires just before the animation is played each time. <br> |
-| [step](#step) |  Fires at each frame of the the animation. <br> |
+| [ended](#ended) |  Occurs each time after animation stops playing. <br> |
+| [started](#started) |  Occurs each time before animation starts playing. <br> |
+| [step](#step) |  Occurs on animation's each frame. <br> |
 
 
 ## Client properties
@@ -85,13 +85,17 @@ _Getter name:_ get_duration()<br>_Setter name:_ set_duration(value)
 
 _Getter name:_ get_fps()<br>_Setter name:_ set_fps(value)
 
-### target
+### isActive
 
- Target Sys.UI.DomElement of the animation. If the target of this animation is null and the animation has a parent, then it will recursively use the target of the parent animation instead. 
+ A boolean value that determines whether or not animation is active. 
 
-_**Remarks:**_ _Do not set this property in a generic Xml animation description. It should be set using either the extender's TargetControlID or the AnimationTarget property (the latter maps to Sys.Extended.UI.Animation.set\_animationTarget). The only valid way to set this property in the generic Xml animation description is to use the dynamic property TargetScript="$get('myElement')"._
+_Getter name:_ get_isActive()
 
-_Getter name:_ get_target()<br>_Setter name:_ set_target(value)
+### isPlaying
+
+ A boolean value that determines whether or not animation is currently playing. 
+
+_Getter name:_ get_isPlaying()
 
 ### percentComplete
 
@@ -99,17 +103,13 @@ _Getter name:_ get_target()<br>_Setter name:_ set_target(value)
 
 _Getter name:_ get_percentComplete()<br>_Setter name:_ set_percentComplete(value)
 
-### isActive
+### target
 
- true if animation is active, false if not. 
+ Target Sys.UI.DomElement of the animation. If the target of this animation is null and the animation has a parent, then it will recursively use the target of the parent animation instead. 
 
-_Getter name:_ get_isActive()
+_**Remarks:**_ _Do not set this property in a generic Xml animation description. It should be set using either the extender's TargetControlID or the AnimationTarget property (the latter maps to Sys.Extended.UI.Animation.set\_animationTarget). The only valid way to set this property in the generic Xml animation description is to use the dynamic property TargetScript="$get('myElement')"._
 
-### isPlaying
-
- true if animation is playing, false if not. 
-
-_Getter name:_ get_isPlaying()
+_Getter name:_ get_target()<br>_Setter name:_ set_target(value)
 
 ## Client methods
 
@@ -134,50 +134,6 @@ _Params:_
     * _Description:_ Number of steps per second. The default is 25.
 
 
-### play()
-
- Play the animation from the beginning or where it was left off when paused. 
-
-_**Remarks:**_ _If this animation is the child of another, you must call play on its parent instead._
-
-### pause()
-
- Pause the animation if it is playing. Calling play will resume where the animation left off. 
-
-_**Remarks:**_ _If this animation is the child of another, you must call pause on its parent instead._
-
-### stop(finish)
-
- Stop playing the animation. 
-
-_**Remarks:**_ _If this animation is the child of another, you must call stop on its parent instead._
-
-_Params:_
-
-* **finish**
-    * _Type:_ Boolean
-    * _Description:_ Whether or not stopping the animation should leave the target element in a state consistent with the animation playing completely by performing the last step. The default value is true.
-
-
-### onStart()
-
- The onStart method is called just before the animation is played each time. 
-
-### onStep(percentage)
-
- The onStep method is called repeatedly to progress the animation through each frame. 
-
-_Params:_
-
-* **percentage**
-    * _Type:_ Number
-    * _Description:_ Percentage of the animation already complete.
-
-
-### onEnd()
-
- The onEnd method is called just after the animation is played each time. 
-
 ### getAnimatedValue(percentage)
 
  Determine the state of the animation after the given percentage of its duration has elapsed. 
@@ -187,17 +143,6 @@ _Params:_
 * **percentage**
     * _Type:_ Number
     * _Description:_ Percentage of the animation already complete.
-
-
-### setValue(value)
-
- Set the current state of the animation. 
-
-_Params:_
-
-* **value**
-    * _Type:_ Object
-    * _Description:_ Animation state.
 
 
 ### interpolate(start, end, percentage)
@@ -221,6 +166,48 @@ _Params:_
     * _Description:_ Percentage completed in the range to interpolate.
 
 
+### onEnd()
+
+ The onEnd method is called just after the animation is played each time. 
+
+### onStart()
+
+ The onStart method is called just before the animation is played each time. 
+
+### onStep(percentage)
+
+ The onStep method is called repeatedly to progress the animation through each frame. 
+
+_Params:_
+
+* **percentage**
+    * _Type:_ Number
+    * _Description:_ Percentage of the animation already complete.
+
+
+### pause()
+
+ Pause the animation if it is playing. Calling play will resume where the animation left off. 
+
+_**Remarks:**_ _If this animation is the child of another, you must call pause on its parent instead._
+
+### play()
+
+ Play the animation from the beginning or where it was left off when paused. 
+
+_**Remarks:**_ _If this animation is the child of another, you must call play on its parent instead._
+
+### setAnimationTarget(id)
+
+ Set the animation target by its identifier. 
+
+_Params:_
+
+* **id**
+    * _Type:_ Object
+    * _Description:_ ID of a Sys.UI.DomElement or Sys.UI.Control to use as the target of the animation If no Sys.UI.DomElement or Sys.UI.Control can be found for the given ID, an argument exception will be thrown.
+
+
 ### setOwner(owner)
 
  Makes this animation the child of another animation. 
@@ -232,38 +219,51 @@ _Params:_
     * _Description:_ Parent animation.
 
 
-### setAnimationTarget(id)
+### setValue(value)
 
- Sets animation target by id. 
+ Set the current state of the animation. 
 
 _Params:_
 
-* **id**
+* **value**
     * _Type:_ Object
-    * _Description:_ ID of a Sys.UI.DomElement or Sys.UI.Control to use as the target of the animation If no Sys.UI.DomElement or Sys.UI.Control can be found for the given ID, an argument exception will be thrown.
+    * _Description:_ Animation state.
+
+
+### stop(finish)
+
+ Stop playing the animation. 
+
+_**Remarks:**_ _If this animation is the child of another, you must call stop on its parent instead._
+
+_Params:_
+
+* **finish**
+    * _Type:_ Boolean
+    * _Description:_ Whether or not stopping the animation should leave the target element in a state consistent with the animation playing completely by performing the last step. The default value is true.
 
 
 ## Client events
 
-### started
-
- Fires just before the animation is played each time. 
-
-_Add event handler method:_ add_started(handler)<br>_Remove event handler method:_ remove_started(handler)<br>_Raise event method:_ raise_started()
-
-
-
 ### ended
 
- Fires just after the animation is played each time. 
+ Occurs each time after animation stops playing. 
 
 _Add event handler method:_ add_ended(handler)<br>_Remove event handler method:_ remove_ended(handler)<br>_Raise event method:_ raise_ended()
 
 
 
+### started
+
+ Occurs each time before animation starts playing. 
+
+_Add event handler method:_ add_started(handler)<br>_Remove event handler method:_ remove_started(handler)<br>_Raise event method:_ raise_started()
+
+
+
 ### step
 
- Fires at each frame of the the animation. 
+ Occurs on animation's each frame. 
 
 _Add event handler method:_ add_step(handler)<br>_Remove event handler method:_ remove_step(handler)<br>_Raise event method:_ raise_step()
 
