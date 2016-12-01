@@ -45,16 +45,11 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, width, height, unit)](#ctortarget-duration-fps-width-height-unit) | <br> |
+| [constructor(target, duration, fps, width, height, unit)](#constructortarget-duration-fps-width-height-unit) | <br> |
+| [onStart()](#onstart) |  The onStart method is called just before the animation is played each time. <br> |
 
 
 ## Client properties
-
-### width
-
- New width of the element. 
-
-_Getter name:_ get_width()<br>_Setter name:_ set_width(value)
 
 ### height
 
@@ -68,9 +63,15 @@ _Getter name:_ get_height()<br>_Setter name:_ set_height(value)
 
 _Getter name:_ get_unit()<br>_Setter name:_ set_unit(value)
 
+### width
+
+ New width of the element. 
+
+_Getter name:_ get_width()<br>_Setter name:_ set_width(value)
+
 ## Client methods
 
-### .ctor(target, duration, fps, width, height, unit)
+### constructor(target, duration, fps, width, height, unit)
 
 
 
@@ -105,3 +106,7 @@ _Params:_
     * _Type:_ String
     * _Description:_ Length unit for the size of the target. The default value is 'px'.
 
+
+### onStart()
+
+ The onStart method is called just before the animation is played each time. 

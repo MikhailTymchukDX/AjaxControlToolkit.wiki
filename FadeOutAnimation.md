@@ -36,13 +36,13 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, minimumOpacity, maximumOpacity, forceLayoutInIE)](#ctortarget-duration-fps-minimumopacity-maximumopacity-forcelayoutinie) | <br> |
+| [constructor(target, duration, fps, minimumOpacity, maximumOpacity, forceLayoutInIE)](#constructortarget-duration-fps-minimumopacity-maximumopacity-forcelayoutinie) | <br> |
 | [onStart()](#onstart) |  The onStart method is called just before the animation is played each time. <br> |
 
 
 ## Client methods
 
-### .ctor(target, duration, fps, minimumOpacity, maximumOpacity, forceLayoutInIE)
+### constructor(target, duration, fps, minimumOpacity, maximumOpacity, forceLayoutInIE)
 
 
 

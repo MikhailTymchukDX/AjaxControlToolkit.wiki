@@ -47,24 +47,14 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, scaleFactor, unit, center, scaleFont, fontUnit)](#ctortarget-duration-fps-scalefactor-unit-center-scalefont-fontunit) | <br> |
+| [constructor(target, duration, fps, scaleFactor, unit, center, scaleFont, fontUnit)](#constructortarget-duration-fps-scalefactor-unit-center-scalefont-fontunit) | <br> |
 | [getAnimatedValue(percentage)](#getanimatedvaluepercentage) |  Get the amount to scale the target. <br> |
+| [onEnd()](#onend) |  The onEnd method is called just after the animation is played each time. <br> |
+| [onStart()](#onstart) |  The onStart method is called just before the animation is played each time. <br> |
 | [setValue(scale)](#setvaluescale) |  Scale the target by the given percentage. <br> |
 
 
 ## Client properties
-
-### scaleFactor
-
- The amount to scale the target (a scaleFactor of .5 will shrink it in half and a scaleFactor of 2.0 will double it). The default value is 1, which does no scaling. 
-
-_Getter name:_ get_scaleFactore()<br>_Setter name:_ set_scaleFactore(value)
-
-### unit
-
- Length unit for the size of the target. The default value is 'px'. 
-
-_Getter name:_ get_unit()<br>_Setter name:_ set_unit(value)
 
 ### center
 
@@ -72,21 +62,33 @@ _Getter name:_ get_unit()<br>_Setter name:_ set_unit(value)
 
 _Getter name:_ get_center()<br>_Setter name:_ set_center(value)
 
-### scaleFont
-
- Whether the font should be scaled along with the size. 
-
-_Getter name:_ get_scaleFont()<br>_Setter name:_ set_scaleFont(value)
-
 ### fontUnit
 
  Unit of the font, which is only used if scaleFont is true. The default value is 'pt'. 
 
 _Getter name:_ get_fontUnit()<br>_Setter name:_ set_fontUnit(value)
 
+### scaleFactor
+
+ The amount to scale the target (a scaleFactor of .5 will shrink it in half and a scaleFactor of 2.0 will double it). The default value is 1, which does no scaling. 
+
+_Getter name:_ get_scaleFactore()<br>_Setter name:_ set_scaleFactore(value)
+
+### scaleFont
+
+ Whether the font should be scaled along with the size. 
+
+_Getter name:_ get_scaleFont()<br>_Setter name:_ set_scaleFont(value)
+
+### unit
+
+ Length unit for the size of the target. The default value is 'px'. 
+
+_Getter name:_ get_unit()<br>_Setter name:_ set_unit(value)
+
 ## Client methods
 
-### .ctor(target, duration, fps, scaleFactor, unit, center, scaleFont, fontUnit)
+### constructor(target, duration, fps, scaleFactor, unit, center, scaleFont, fontUnit)
 
 
 
@@ -142,6 +144,14 @@ _Params:_
     * _Type:_ Number
     * _Description:_ Percentage of the animation already complete.
 
+
+### onEnd()
+
+ The onEnd method is called just after the animation is played each time. 
+
+### onStart()
+
+ The onStart method is called just before the animation is played each time. 
 
 ### setValue(scale)
 

@@ -43,7 +43,7 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, property, propertyKey, startValue, endValue, unit)](#ctortarget-duration-fps-property-propertykey-startvalue-endvalue-unit) | <br> |
+| [constructor(target, duration, fps, property, propertyKey, startValue, endValue, unit)](#constructortarget-duration-fps-property-propertykey-startvalue-endvalue-unit) | <br> |
 | [getAnimatedValue(percentage)](#getanimatedvaluepercentage) |  Get the interpolated length value. <br> |
 
 
@@ -57,7 +57,7 @@ _Getter name:_ get_unit()<br>_Setter name:_ set_unit(value)
 
 ## Client methods
 
-### .ctor(target, duration, fps, property, propertyKey, startValue, endValue, unit)
+### constructor(target, duration, fps, property, propertyKey, startValue, endValue, unit)
 
 
 

@@ -48,7 +48,7 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps)](#ctortarget-duration-fps) | <br> |
+| [constructor(target, duration, fps)](#constructortarget-duration-fps) | <br> |
 | [getAnimatedValue(percentage)](#getanimatedvaluepercentage) |  Determine the state of the animation after the given percentage of its duration has elapsed. <br> |
 | [interpolate(start, end, percentage)](#interpolatestart-end-percentage) |  The interpolate function is used to find the appropriate value between starting and ending values given the current percentage. <br> |
 | [onEnd()](#onend) |  The onEnd method is called just after the animation is played each time. <br> |
@@ -113,7 +113,7 @@ _Getter name:_ get_target()<br>_Setter name:_ set_target(value)
 
 ## Client methods
 
-### .ctor(target, duration, fps)
+### constructor(target, duration, fps)
 
 
 

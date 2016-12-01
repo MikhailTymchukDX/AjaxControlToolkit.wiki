@@ -36,7 +36,7 @@
 
 | Name | Description |
 | --- | --- |
-| [isInfinite](#isinfinite) |  If animation runs endlessly. <br> |
+| [isInfinite](#isinfinite) |  A boolean value that determines whether or not animation runs in an infinite loop until it is explicitly stopped. <br> |
 | [iterations](#iterations) |  Number of times to repeatedly play the sequence. If zero or less iterations are specified, the sequence will repeat forever. The default value is 1 iteration. <br> |
 
 
@@ -44,7 +44,7 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, animations, iterations)](#ctortarget-duration-fps-animations-iterations) |  The SequenceAnimation ignores the duration and fps properties, and will let each of its child animations use any settings they please. <br> |
+| [constructor(target, duration, fps, animations, iterations)](#constructortarget-duration-fps-animations-iterations) |  The SequenceAnimation ignores the duration and fps properties, and will let each of its child animations use any settings they please. <br> |
 | [onEnd()](#onend) |  The onEnd method is called just after the animation is played each time. <br> |
 | [onStart()](#onstart) |  The onStart method is called just before the animation is played each time. <br> |
 | [onStep(percentage)](#onsteppercentage) |  Raises an invalid operation exception because this will only be called if a SequenceAnimation has been nested inside an Sys.Extended.UI.Animation.ParallelAnimation (or a derived type). <br> |
@@ -55,21 +55,21 @@
 
 ## Client properties
 
+### isInfinite
+
+ A boolean value that determines whether or not animation runs in an infinite loop until it is explicitly stopped. 
+
+_Getter name:_ get_isInfinite()
+
 ### iterations
 
  Number of times to repeatedly play the sequence. If zero or less iterations are specified, the sequence will repeat forever. The default value is 1 iteration. 
 
 _Getter name:_ get_iterations()<br>_Setter name:_ set_iterations(value)
 
-### isInfinite
-
- If animation runs endlessly. 
-
-_Getter name:_ get_isInfinite()
-
 ## Client methods
 
-### .ctor(target, duration, fps, animations, iterations)
+### constructor(target, duration, fps, animations, iterations)
 
  The SequenceAnimation ignores the duration and fps properties, and will let each of its child animations use any settings they please. 
 
@@ -100,23 +100,9 @@ _Params:_
     * _Description:_ Number of times to repeatedly play the sequence. If zero or less iterations are specified, the sequence will repeat forever. The default value is 1 iteration.
 
 
-### stop()
+### onEnd()
 
- Stop playing the entire sequence of animations. 
-
-_**Remarks:**_ _Stopping this animation will perform the last step of each child animation, thereby leaving their target elements in a state consistent with the animation playing completely. If this animation is the child of another, you must call stop on its parent instead._
-
-### pause()
-
- Pause the animation if it is playing. Calling play will resume where the animation left off. 
-
-_**Remarks:**_ _If this animation is the child of another, you must call pause on its parent instead._
-
-### play()
-
- Play the sequence of animations from the beginning or where it was left off when paused. 
-
-_**Remarks:**_ _If this animation is the child of another, you must call play on its parent instead._
+ The onEnd method is called just after the animation is played each time. 
 
 ### onStart()
 
@@ -133,6 +119,20 @@ _Params:_
     * _Description:_ Percentage of the animation already complete.
 
 
-### onEnd()
+### pause()
 
- The onEnd method is called just after the animation is played each time. 
+ Pause the animation if it is playing. Calling play will resume where the animation left off. 
+
+_**Remarks:**_ _If this animation is the child of another, you must call pause on its parent instead._
+
+### play()
+
+ Play the sequence of animations from the beginning or where it was left off when paused. 
+
+_**Remarks:**_ _If this animation is the child of another, you must call play on its parent instead._
+
+### stop()
+
+ Stop playing the entire sequence of animations. 
+
+_**Remarks:**_ _Stopping this animation will perform the last step of each child animation, thereby leaving their target elements in a state consistent with the animation playing completely. If this animation is the child of another, you must call stop on its parent instead._

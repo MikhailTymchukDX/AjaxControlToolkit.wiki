@@ -36,7 +36,7 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, animations)](#ctortarget-duration-fps-animations) | <br> |
+| [constructor(target, duration, fps, animations)](#constructortarget-duration-fps-animations) | <br> |
 | [getSelectedIndex()](#getselectedindex) |  Get the index of the animation that is selected to be played. If this returns an index outside the bounds of the child animations array, then nothing is played. <br> |
 | [onEnd()](#onend) |  The onEnd method is called just after the animation is played each time. <br> |
 | [onStart()](#onstart) |  The onStart method is called just before the animation is played each time. <br> |
@@ -45,7 +45,7 @@
 
 ## Client methods
 
-### .ctor(target, duration, fps, animations)
+### constructor(target, duration, fps, animations)
 
 
 
@@ -75,6 +75,10 @@ _Params:_
 
  Get the index of the animation that is selected to be played. If this returns an index outside the bounds of the child animations array, then nothing is played. 
 
+### onEnd()
+
+ The onEnd method is called just after the animation is played each time. 
+
 ### onStart()
 
  The onStart method is called just before the animation is played each time. 
@@ -89,7 +93,3 @@ _Params:_
     * _Type:_ Number
     * _Description:_ Percentage of the animation already complete.
 
-
-### onEnd()
-
- The onEnd method is called just after the animation is played each time. 

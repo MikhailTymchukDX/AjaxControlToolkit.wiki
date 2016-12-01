@@ -43,7 +43,7 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, property, propertyKey, values)](#ctortarget-duration-fps-property-propertykey-values) | <br> |
+| [constructor(target, duration, fps, property, propertyKey, values)](#constructortarget-duration-fps-property-propertykey-values) | <br> |
 | [getAnimatedValue(percentage)](#getanimatedvaluepercentage) |  Assign the value whose index corresponds to the current percentage. <br> |
 
 
@@ -57,7 +57,7 @@ _Getter name:_ get_values()<br>_Setter name:_ set_values(value)
 
 ## Client methods
 
-### .ctor(target, duration, fps, property, propertyKey, values)
+### constructor(target, duration, fps, property, propertyKey, values)
 
 
 

@@ -46,7 +46,7 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, effect, minimumOpacity, maximumOpacity, forceLayoutInIE)](#ctortarget-duration-fps-effect-minimumopacity-maximumopacity-forcelayoutinie) | <br> |
+| [constructor(target, duration, fps, effect, minimumOpacity, maximumOpacity, forceLayoutInIE)](#constructortarget-duration-fps-effect-minimumopacity-maximumopacity-forcelayoutinie) | <br> |
 | [getAnimatedValue(percentage)](#getanimatedvaluepercentage) |  Determine the current opacity after the given percentage of its duration has elapsed. <br> |
 | [onStart()](#onstart) |  The onStart method is called just before the animation is played each time. <br> |
 | [setStartValue(value)](#setstartvaluevalue) |  Set the start value (so that child animations can set the current opacity as the start value when fading in or out). <br> |
@@ -61,11 +61,11 @@
 
 _Getter name:_ get_effect()<br>_Setter name:_ set_effect(value)
 
-### minimumOpacity
+### forceLayoutInIE
 
- Minimum opacity to use when fading in or out. Its value can range from between 0 to 1\. The default value is 0. 
+ Whether or not we should force a layout to be created for Internet Explorer by giving it a width and setting its background color (the latter is required in case the user has ClearType enabled). The default value is true. This is obviously ignored when working in other browsers. 
 
-_Getter name:_ get_minimumOpacity()<br>_Setter name:_ set_minimumOpacity(value)
+_Getter name:_ get_forceLayoutInIE()<br>_Setter name:_ set_forceLayoutInIE(value)
 
 ### maximumOpacity
 
@@ -73,15 +73,15 @@ _Getter name:_ get_minimumOpacity()<br>_Setter name:_ set_minimumOpacity(value)
 
 _Getter name:_ get_maximumOpacity()<br>_Setter name:_ set_maximumOpacity(value)
 
-### forceLayoutInIE
+### minimumOpacity
 
- Whether or not we should force a layout to be created for Internet Explorer by giving it a width and setting its background color (the latter is required in case the user has ClearType enabled). The default value is true. This is obviously ignored when working in other browsers. 
+ Minimum opacity to use when fading in or out. Its value can range from between 0 to 1\. The default value is 0. 
 
-_Getter name:_ get_forceLayoutInIE()<br>_Setter name:_ set_forceLayoutInIE(value)
+_Getter name:_ get_minimumOpacity()<br>_Setter name:_ set_minimumOpacity(value)
 
 ## Client methods
 
-### .ctor(target, duration, fps, effect, minimumOpacity, maximumOpacity, forceLayoutInIE)
+### constructor(target, duration, fps, effect, minimumOpacity, maximumOpacity, forceLayoutInIE)
 
 
 
@@ -122,10 +122,6 @@ _Params:_
     * _Description:_ whether or not we should force a layout to be created for Internet Explorer by giving it a width and setting its background color (the latter is required in case the user has ClearType enabled). The default value is true. This is obviously ignored when working in other browsers.
 
 
-### onStart()
-
- The onStart method is called just before the animation is played each time. 
-
 ### getAnimatedValue(percentage)
 
  Determine the current opacity after the given percentage of its duration has elapsed. 
@@ -137,16 +133,9 @@ _Params:_
     * _Description:_ Percentage of the animation already complete.
 
 
-### setValue(value)
+### onStart()
 
- Set the current opacity of the element. 
-
-_Params:_
-
-* **value**
-    * _Type:_ Number
-    * _Description:_ Current opacity (as retreived from getAnimatedValue).
-
+ The onStart method is called just before the animation is played each time. 
 
 ### setStartValue(value)
 
@@ -157,4 +146,15 @@ _Params:_
 * **value**
     * _Type:_ Number
     * _Description:_ Opacity to start fade animation with.
+
+
+### setValue(value)
+
+ Set the current opacity of the element. 
+
+_Params:_
+
+* **value**
+    * _Type:_ Number
+    * _Description:_ Current opacity (as retreived from getAnimatedValue).
 

@@ -36,34 +36,34 @@
 
 | Name | Description |
 | --- | --- |
-| [endValue](#endvalue) |  End of the range of values. <br> |
-| [startValue](#startvalue) |  Start of the range of values. <br> |
+| [endValue](#endvalue) |  Specifies the end value of the value range. <br> |
+| [startValue](#startvalue) |  Specifies the start value of the value range. <br> |
 
 
 ## Client methods
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, property, propertyKey, startValue, endValue)](#ctortarget-duration-fps-property-propertykey-startvalue-endvalue) | <br> |
+| [constructor(target, duration, fps, property, propertyKey, startValue, endValue)](#constructortarget-duration-fps-property-propertykey-startvalue-endvalue) | <br> |
 
 
 ## Client properties
 
-### startValue
-
- Start of the range of values. 
-
-_Getter name:_ get_startValue()<br>_Setter name:_ set_startValue(value)
-
 ### endValue
 
- End of the range of values. 
+ Specifies the end value of the value range. 
 
 _Getter name:_ get_endValue()<br>_Setter name:_ set_endValue(value)
 
+### startValue
+
+ Specifies the start value of the value range. 
+
+_Getter name:_ get_startValue()<br>_Setter name:_ set_startValue(value)
+
 ## Client methods
 
-### .ctor(target, duration, fps, property, propertyKey, startValue, endValue)
+### constructor(target, duration, fps, property, propertyKey, startValue, endValue)
 
 
 

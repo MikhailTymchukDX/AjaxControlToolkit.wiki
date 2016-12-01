@@ -36,28 +36,28 @@
 
 | Name | Description |
 | --- | --- |
-| [opacity](#opacity) |  Opacity to set the target. <br> |
+| [opacity](#opacity) |  The opacity value to set to the target element. <br> |
 
 
 ## Client methods
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, opacity)](#ctortarget-duration-fps-opacity) | <br> |
-| [doAction()](#doaction) |  Sets the opacity. <br> |
+| [constructor(target, duration, fps, opacity)](#constructortarget-duration-fps-opacity) | <br> |
+| [doAction()](#doaction) |  Sets the target element's opacity. <br> |
 
 
 ## Client properties
 
 ### opacity
 
- Opacity to set the target. 
+ The opacity value to set to the target element. 
 
 _Getter name:_ get_opacity()<br>_Setter name:_ set_opacity(value)
 
 ## Client methods
 
-### .ctor(target, duration, fps, opacity)
+### constructor(target, duration, fps, opacity)
 
 
 
@@ -85,4 +85,4 @@ _Params:_
 
 ### doAction()
 
- Sets the opacity. 
+ Sets the target element's opacity. 

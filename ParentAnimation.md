@@ -43,9 +43,9 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, animations)](#ctortarget-duration-fps-animations) | <br> |
 | [add(animation)](#addanimation) |  Add an animation as a child of this animation. <br> |
 | [clear()](#clear) |  Clear the array of child animations. This will dispose the cleared child animations. <br> |
+| [constructor(target, duration, fps, animations)](#constructortarget-duration-fps-animations) | <br> |
 | [remove(animation)](#removeanimation) |  Remove the animation from the array of child animations. This will dispose the removed animation. <br> |
 | [removeAt(index)](#removeatindex) |  Remove the animation at a given index from the array of child animations. <br> |
 
@@ -60,7 +60,22 @@ _Getter name:_ get_target()
 
 ## Client methods
 
-### .ctor(target, duration, fps, animations)
+### add(animation)
+
+ Add an animation as a child of this animation. 
+
+_Params:_
+
+* **animation**
+    * _Type:_ Object
+    * _Description:_ Child animation to add.
+
+
+### clear()
+
+ Clear the array of child animations. This will dispose the cleared child animations. 
+
+### constructor(target, duration, fps, animations)
 
 
 
@@ -86,17 +101,6 @@ _Params:_
     * _Description:_ Array of child animations to be played.
 
 
-### add(animation)
-
- Add an animation as a child of this animation. 
-
-_Params:_
-
-* **animation**
-    * _Type:_ Object
-    * _Description:_ Child animation to add.
-
-
 ### remove(animation)
 
  Remove the animation from the array of child animations. This will dispose the removed animation. 
@@ -118,7 +122,3 @@ _Params:_
     * _Type:_ Number
     * _Description:_ Index of the child animation to remove.
 
-
-### clear()
-
- Clear the array of child animations. This will dispose the cleared child animations. 

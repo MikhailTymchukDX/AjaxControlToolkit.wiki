@@ -45,24 +45,12 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, iterations, minimumOpacity, maximumOpacity, forceLayoutInIE)](#ctortarget-duration-fps-iterations-minimumopacity-maximumopacity-forcelayoutinie) | <br> |
+| [constructor(target, duration, fps, iterations, minimumOpacity, maximumOpacity, forceLayoutInIE)](#constructortarget-duration-fps-iterations-minimumopacity-maximumopacity-forcelayoutinie) | <br> |
 | [setDuration(value)](#setdurationvalue) |  Override the duration property. <br> |
 | [setFps(value)](#setfpsvalue) |  Override the fps property. <br> |
 
 
 ## Client properties
-
-### minimumOpacity
-
- Minimum opacity to use when fading in or out. Its value can range from between 0 to 1\. The default value is 0. 
-
-_Getter name:_ get_minimumOpacity()<br>_Setter name:_ set_minimumOpacity(value)
-
-### maximumOpacity
-
- Maximum opacity to use when fading in or out. Its value can range from between 0 to 1\. The default value is 1\. 
-
-_Getter name:_ get_maximumOpacity()<br>_Setter name:_ set_maximumOpacity(value)
 
 ### forceLayoutInIE
 
@@ -70,9 +58,21 @@ _Getter name:_ get_maximumOpacity()<br>_Setter name:_ set_maximumOpacity(value)
 
 _Getter name:_ get_forceLayoutInIE()<br>_Setter name:_ set_forceLayoutInIE(value)
 
+### maximumOpacity
+
+ Maximum opacity to use when fading in or out. Its value can range from between 0 to 1\. The default value is 1\. 
+
+_Getter name:_ get_maximumOpacity()<br>_Setter name:_ set_maximumOpacity(value)
+
+### minimumOpacity
+
+ Minimum opacity to use when fading in or out. Its value can range from between 0 to 1\. The default value is 0. 
+
+_Getter name:_ get_minimumOpacity()<br>_Setter name:_ set_minimumOpacity(value)
+
 ## Client methods
 
-### .ctor(target, duration, fps, iterations, minimumOpacity, maximumOpacity, forceLayoutInIE)
+### constructor(target, duration, fps, iterations, minimumOpacity, maximumOpacity, forceLayoutInIE)
 
 
 

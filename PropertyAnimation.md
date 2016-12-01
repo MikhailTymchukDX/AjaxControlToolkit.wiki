@@ -36,7 +36,7 @@
 
 | Name | Description |
 | --- | --- |
-| [property](#property) |  Property of the target element to set when animating. <br> |
+| [property](#property) |  A string value specifying the name of the target element's property to be set when animation plays. <br> |
 | [propertyKey](#propertykey) |  Optional key of the property to be set (which indicates the value property[propertyKey], like style['backgroundColor']). Note that for the style property, the key must be in a JavaScript friendly format (i.e. backgroundColor instead of background-color). <br> |
 
 
@@ -44,17 +44,17 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, property, propertyKey)](#ctortarget-duration-fps-property-propertykey) | <br> |
-| [getValue()](#getvalue) |  Get the current value from the property. <br> |
+| [constructor(target, duration, fps, property, propertyKey)](#constructortarget-duration-fps-property-propertykey) | <br> |
+| [getValue()](#getvalue) |  Get the property's current value. <br> |
 | [onStart()](#onstart) |  The onStart method is called just before the animation is played each time. <br> |
-| [setValue(value)](#setvaluevalue) |  Set the current value of the property. <br> |
+| [setValue(value)](#setvaluevalue) |  Set the property's value. <br> |
 
 
 ## Client properties
 
 ### property
 
- Property of the target element to set when animating. 
+ A string value specifying the name of the target element's property to be set when animation plays. 
 
 _Getter name:_ get_property()<br>_Setter name:_ set_property(value)
 
@@ -66,7 +66,7 @@ _Getter name:_ get_propertyKey()<br>_Setter name:_ set_propertyKey(value)
 
 ## Client methods
 
-### .ctor(target, duration, fps, property, propertyKey)
+### constructor(target, duration, fps, property, propertyKey)
 
 
 
@@ -97,13 +97,17 @@ _Params:_
     * _Description:_ optional key of the property to be set (which indicates the value property[propertyKey], like style['backgroundColor']). Note that for the style property, the key must be in a JavaScript friendly format (i.e. backgroundColor instead of background-color).
 
 
+### getValue()
+
+ Get the property's current value. 
+
 ### onStart()
 
  The onStart method is called just before the animation is played each time. 
 
 ### setValue(value)
 
- Set the current value of the property. 
+ Set the property's value. 
 
 _Params:_
 
@@ -111,7 +115,3 @@ _Params:_
     * _Type:_ Object
     * _Description:_ Value to set.
 
-
-### getValue()
-
- Get the current value from the property. 

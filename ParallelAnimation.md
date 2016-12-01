@@ -36,8 +36,8 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, animations)](#ctortarget-duration-fps-animations) | <br> |
 | [add(animation)](#addanimation) |  Add an animation as a child of this animation and make ourselves its owner. <br> |
+| [constructor(target, duration, fps, animations)](#constructortarget-duration-fps-animations) | <br> |
 | [onEnd()](#onend) |  Finish playing all of the child animations. <br> |
 | [onStart()](#onstart) |  Get the child animations ready to play. <br> |
 | [onStart(percentage)](#onstartpercentage) |  Progress the child animations through each frame. <br> |
@@ -45,7 +45,18 @@
 
 ## Client methods
 
-### .ctor(target, duration, fps, animations)
+### add(animation)
+
+ Add an animation as a child of this animation and make ourselves its owner. 
+
+_Params:_
+
+* **animation**
+    * _Type:_ Object
+    * _Description:_ Child animation to add.
+
+
+### constructor(target, duration, fps, animations)
 
 
 
@@ -71,16 +82,9 @@ _Params:_
     * _Description:_ Array of child animations.
 
 
-### add(animation)
+### onEnd()
 
- Add an animation as a child of this animation and make ourselves its owner. 
-
-_Params:_
-
-* **animation**
-    * _Type:_ Object
-    * _Description:_ Child animation to add.
-
+ Finish playing all of the child animations. 
 
 ### onStart()
 
@@ -96,7 +100,3 @@ _Params:_
     * _Type:_ Number
     * _Description:_ Percentage of the animation already complete.
 
-
-### onEnd()
-
- Finish playing all of the child animations. 

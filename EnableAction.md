@@ -43,7 +43,7 @@
 
 | Name | Description |
 | --- | --- |
-| [.ctor(target, duration, fps, enabled)](#ctortarget-duration-fps-enabled) | <br> |
+| [constructor(target, duration, fps, enabled)](#constructortarget-duration-fps-enabled) | <br> |
 | [doAction()](#doaction) |  Sets the enabled property of the target. <br> |
 
 
@@ -57,7 +57,7 @@ _Getter name:_ get_enabled()<br>_Setter name:_ set_enabled(value)
 
 ## Client methods
 
-### .ctor(target, duration, fps, enabled)
+### constructor(target, duration, fps, enabled)
 
 
 
